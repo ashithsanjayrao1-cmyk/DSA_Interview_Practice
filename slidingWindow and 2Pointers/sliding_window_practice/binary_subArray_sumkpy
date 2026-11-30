@@ -1,0 +1,38 @@
+class Solution():
+
+    def binarySubarray(self,arr,goal):
+
+
+
+
+        def atmost(k):
+
+            if k < 0:
+                return 0
+
+            n = len(arr)
+
+            l = 0
+            r = 0
+
+            count = 0
+
+            current_sum = 0
+
+
+            while r < n:
+                current_sum += arr[r]
+
+                while current_sum > k:
+                    current_sum -= arr[l]
+
+                    l += 1
+                count += (r-l+1)
+
+                r+=1
+
+            return count
+        return atmost(goal) - atmost(goal-1)
+
+s1 = Solution()
+print(s1.binarySubarray([0, 1, 0], goal=1))

@@ -1,0 +1,36 @@
+class Solution():
+    def candy(self,ratings):
+
+        sum = 1
+        n = len(ratings)
+        i = 1
+
+
+        while i < n:
+            if ratings[i] == ratings[i-1]:
+                sum = sum+1
+                i += 1
+                continue
+            peak = 1
+            while i <n and ratings[i] > ratings[i-1]:
+                peak+=1
+                sum += peak
+                i += 1
+
+            down = 1
+
+            while i< n and ratings[i] < ratings[i-1]:
+                sum+= down
+                i+=1
+                down+=1
+
+            if down > peak:
+                sum += down - peak
+        return sum
+
+s1 = Solution()
+print(s1.candy([0, 2, 4, 3, 2, 1, 1, 3, 5, 6, 4, 0, 0]))
+
+
+            
+            
