@@ -27,9 +27,7 @@ class Solution():
 
 s1 = Solution()
 
-print(s1.max_points([1,2,3,4,5,
-
-6],3))
+print(s1.max_points([1,2,3,4,5,6],3))
 
 
 

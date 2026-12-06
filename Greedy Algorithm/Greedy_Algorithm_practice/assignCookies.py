@@ -7,6 +7,8 @@ class Solution():
         n = len(students)
         m = len(cookie)
 
+
+
         l = 0
 
         r = 0

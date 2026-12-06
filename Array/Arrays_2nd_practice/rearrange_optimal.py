@@ -17,6 +17,8 @@ class Solution():
                 ans[neg] = arr[i]
                 neg += 2
 
+        if  
+
         return ans
 s1 = Solution()
 print(s1.rearrange([2,4,5,-1,-3,-4]))

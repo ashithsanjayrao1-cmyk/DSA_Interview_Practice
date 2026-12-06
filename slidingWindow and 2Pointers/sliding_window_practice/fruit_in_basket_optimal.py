@@ -14,7 +14,7 @@ class Solution():
 
             hash_map[arr[r]] = hash_map.get(arr[r],0) + 1
 
-            while len(hash_map) > 2:
+            if len(hash_map) > 2:
                 hash_map [arr[l]] -= 1
 
 

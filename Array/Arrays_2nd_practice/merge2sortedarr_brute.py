@@ -33,11 +33,11 @@ class Solution():
         for i in range(n+m):
             if i < n:
                 arr1[i] = arr3[i]
-            # else:
+            else:
 
-            #     arr2[i-n] = arr3[i]
+                arr2[i-n] = arr3[i]
 
-        return arr1
+        return arr2
     
 s1 = Solution()
 print(s1.mergeTwoArrays([-5, -2, 4, 5, 0, 0, 0],[-3, 1, 8],4,3))

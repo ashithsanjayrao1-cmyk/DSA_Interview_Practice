@@ -32,7 +32,7 @@ class Solution():
 
         low = min(matrix[i][0] for i in range(n))
 
-        high = max(matrix[i][m-1] for i in range(m))
+        high = max(matrix[i][m-1] for i in range(n))
 
         req = (n*m)//2
 

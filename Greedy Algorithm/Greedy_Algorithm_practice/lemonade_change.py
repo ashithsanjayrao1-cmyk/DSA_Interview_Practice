@@ -33,7 +33,7 @@ class Solution():
                 
                 elif five >= 3:
                     twent +=1
-                    five-=1
+                    five-=3
 
                 
                 else:

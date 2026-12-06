@@ -14,5 +14,7 @@ class SOlution():
         return arr
 s1 = SOlution()
 
+
+
 print(s1.leftRotate([1, 2, 3, 4, 5]))
 

@@ -28,4 +28,4 @@ class Solution():
 
 s1 = Solution()
 
-print(s1.BinarySearch([ [1, 2, 3, 4], [5, 6, 7, 1], [9, 10, 11, 12] ], target = 8))
+print(s1.BinarySearch([ [1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12] ], target = 8))

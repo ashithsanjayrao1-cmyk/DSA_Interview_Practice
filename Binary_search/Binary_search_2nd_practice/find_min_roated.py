@@ -25,6 +25,7 @@ class Solution():
             else:
 
                 mini = min(mini,arr[mid])
+                
                 high = mid-1
 
         return mini

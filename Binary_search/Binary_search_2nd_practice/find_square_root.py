@@ -8,7 +8,7 @@ class Solution():
 
             mid = (low+high)//2
 
-            if num[mid]*num[mid] > num:
+            if mid*mid > num:
                 high = mid-1
 
             else:

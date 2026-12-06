@@ -7,6 +7,7 @@ class Queue:
 
     def push(self,x):
 
+
         while self.s1:
 
             top_element = self.s1.pop()

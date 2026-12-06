@@ -60,6 +60,7 @@ def deletekthElement(head,k):
 
         back_node.next = None
         temp.prev = None
+        
         return head
     else:
 

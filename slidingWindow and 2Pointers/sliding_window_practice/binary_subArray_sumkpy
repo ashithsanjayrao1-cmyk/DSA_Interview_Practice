@@ -33,6 +33,6 @@ class Solution():
 
             return count
         return atmost(goal) - atmost(goal-1)
-
+ 
 s1 = Solution()
 print(s1.binarySubarray([0, 1, 0], goal=1))

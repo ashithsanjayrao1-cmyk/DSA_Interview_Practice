@@ -30,5 +30,4 @@ class Solution():
         return -1
 s1 = Solution()
 print(s1.binarySearch([1,2,3,4,5]))
-
              

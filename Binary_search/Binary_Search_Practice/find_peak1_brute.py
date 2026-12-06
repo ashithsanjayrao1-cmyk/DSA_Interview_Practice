@@ -1,7 +1,7 @@
 class Solution():
     def findPeak(self,arr):
         n = len(arr)
-        peak = 00
+
 
         for i in range(n):
             if i == 0:

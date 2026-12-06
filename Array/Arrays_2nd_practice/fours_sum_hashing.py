@@ -23,4 +23,4 @@ class Solution():
 
         return [list(quad) for quad in quadraplets]
 s1 = Solution()
-print(s1.fourSum([1,1,3,4,-3],5))
+print(s1.fourSum([1,-2,3,5,7,9],7))

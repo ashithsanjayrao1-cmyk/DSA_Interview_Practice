@@ -16,7 +16,7 @@ class SOlution():
             if hash_map[arr[i]] > n//2:
                 return arr[i]
 
-        return arr[i]
+        return arr[i] 
 s1 = SOlution()
 arr = [7,0,1,0,2,7,7,7,7,7]
 

@@ -3,7 +3,7 @@ class Solution():
         n = len(matrix)
         m = len(matrix[0])
 
-        max_count = -1
+        max_count = 0
 
         index = -1
 

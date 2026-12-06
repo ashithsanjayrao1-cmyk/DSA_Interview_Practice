@@ -15,6 +15,8 @@ class Solution():
 
 
         self.reverse(arr,0,n-1)
+
+        
         self.reverse(arr,0,k-1)
         self.reverse(arr,k,n-1)
 

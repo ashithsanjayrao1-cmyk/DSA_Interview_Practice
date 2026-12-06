@@ -21,4 +21,4 @@ class Solution():
 
 
 s1 = Solution()
-print(s1.moveZeroesEnd([0, 0, 0]))
+print(s1.moveZeroesEnd([0, 0, 0, 1, 3, -2]))

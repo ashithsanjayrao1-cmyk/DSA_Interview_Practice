@@ -17,6 +17,7 @@ class Stack:
 
             front_element = self.q[0]
             self.q.append(front_element)
+            self.q.popleft()
 
 
     def pop(self):

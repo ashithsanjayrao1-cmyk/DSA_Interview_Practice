@@ -16,7 +16,7 @@ class Solution():
         count_profit = 0
         max_deadline = -1
 
-        for i in range(0,n):
+        for i in range(n):
             max_deadline = max(max_deadline,arr[i].deadline)
 
         hash_arr = [-1] * (max_deadline+1)

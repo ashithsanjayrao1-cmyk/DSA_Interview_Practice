@@ -46,7 +46,9 @@ if __name__ == "__main__":
     st.push(20)
     
     print(f"Top element: {st.top()}")   # Output: 20
-    print(f"Stack size: {st.size()}")   # Output: 2
+    print(f"Stack size: {st.size()}") 
+    
+      # Output: 2
     
     print(f"Popped: {st.pop()}")        # Output: 20
     print(f"New top: {st.top()}")

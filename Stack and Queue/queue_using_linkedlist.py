@@ -49,8 +49,8 @@ if __name__ == "__main__":
     q.push(10)
     q.push(20)
     
-    print(f"Top element: {q.top()}")   # Output: 10
-    print(f"Queue size: {q.size()}")   # Output: 2
+    print(f"Top element: {q.top()}") 
+    print(f"Queue size: {q.size()}")  
     
-    print(f"Popped: {q.pop()}")        # Output: 10
+    print(f"Popped: {q.pop()}")        
     print(f"New top: {q.top()}")

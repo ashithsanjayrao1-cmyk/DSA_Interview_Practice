@@ -22,4 +22,4 @@ class Solution():
         return self.validParenthesis(s,0,0)
 
 s1 = Solution()
-print(s1.checkValidString("()*)*()"))
+print(s1.checkValidString("(*))")) 

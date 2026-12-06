@@ -28,7 +28,7 @@ class Solution():
 
         for i in range(n):
 
-            if matrix[i][0] < target and target <= matrix[i][m-1]:
+            if matrix[i][0] <= target and target <= matrix[i][m-1]:
 
                 return self.binarySearch(matrix[i],target)
 

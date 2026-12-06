@@ -16,6 +16,7 @@ class Solution():
                             quaruplets.add(tuple(temp))
 
         return [list(quad) for quad in quaruplets]
+    
 s1 = Solution()
 print(s1.fourSum([1,-2,3,5,7,9],7))
 

@@ -6,6 +6,8 @@ class Solution():
 
         for r in range(n):
 
+
+
             if arr[r] !=  arr[l]:
                 arr[l+1] = arr[r]
                 l += 1

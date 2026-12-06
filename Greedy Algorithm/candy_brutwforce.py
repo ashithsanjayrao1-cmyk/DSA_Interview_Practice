@@ -2,6 +2,7 @@ class Solution():
     def Candy(self,ratings):
         n = len(ratings)
         left =[0] * n
+            
         right = [0] * n
 
         left[0] = 1

@@ -13,4 +13,4 @@ class Solution():
         return True
 
 s1 = Solution()
-print(s1.jumpGame([1,2,3,1,1,0,2,5]))
+print(s1.jumpGame([1,2,4,1,1,0,2,5]))

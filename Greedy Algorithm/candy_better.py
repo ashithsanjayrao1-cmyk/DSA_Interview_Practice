@@ -1,4 +1,5 @@
 class Solution():
+
     def candy(self,ratings):
         n = len(ratings)
 

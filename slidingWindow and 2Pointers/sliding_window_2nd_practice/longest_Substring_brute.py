@@ -2,7 +2,7 @@ class Solution():
     def longestSubstring(self,s,k):
         n = len(s)
         
-        max_len = -1
+        max_len = 0
 
         for i in range(n):
 

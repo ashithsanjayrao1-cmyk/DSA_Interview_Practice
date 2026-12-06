@@ -3,7 +3,7 @@ class SOlution():
 
         n = len(arrival)
 
-        
+        arrival.sort()
         departure.sort()
         maxCount = 0
 

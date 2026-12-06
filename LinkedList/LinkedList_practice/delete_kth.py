@@ -69,6 +69,7 @@ def print_doubly_linked_list(head):
     temp = head
     while temp is not None:
         print(temp.data, end=" <-> ")
+        
         temp = temp.next
     print("None")
 
