@@ -30,7 +30,7 @@ class Solution():
 
                 
 
-                hash_map[ord(s[l])] -= 1
+                hash_map[ord(s[l])] += 1
                 if hash_map[ord(s[l])] > 0:
                     count -= 1
 
