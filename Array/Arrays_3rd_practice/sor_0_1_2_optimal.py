@@ -25,3 +25,5 @@ class Solution():
 
 s1 = Solution()
 print(s1.sort012([1, 0, 2, 1, 0]))
+
+

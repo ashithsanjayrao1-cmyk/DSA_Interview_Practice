@@ -6,7 +6,7 @@ class Solution():
         ans = [[0 for _ in range(n)] for _ in range(n)]
         for i in range(n):
             for j in range(n):
-                ans[j][n-i-1] = matrix[i][j]
+                ans[j][n-1-i] = matrix[i][j]
 
         return ans
 s1 = Solution()

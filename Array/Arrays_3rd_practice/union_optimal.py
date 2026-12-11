@@ -23,6 +23,8 @@ class Solution():
 
                     union_arr.append(arr2[r])
 
+
+
                 r += 1
 
 

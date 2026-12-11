@@ -13,7 +13,6 @@ class Solution():
                     if required in seen:
                         temp = [arr[i],arr[j],arr[k],required]
                         temp.sort()
-
                         quadra.add(tuple(temp))
 
                     seen.add(arr[k])

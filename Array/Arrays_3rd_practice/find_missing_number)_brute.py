@@ -5,7 +5,7 @@ class Solution():
         for i in range(n+1):
             flag = 0
 
-            for j in range(i,n):
+            for j in range(n):
                 if arr[j]== i:
                     flag = 1
                     break

@@ -13,6 +13,7 @@ class Solution():
             for j in range(i,n):
 
                 idx = s[j]
+                
 
                 if hash_map[idx] == 1:
                     hash_map[idx] -=1

@@ -10,6 +10,7 @@ class SOlution():
             ans_val = ans_val//i
             ans.append(ans_val)
 
+
         return ans
 
     def generateTriangle(self,n):

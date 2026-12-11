@@ -22,6 +22,6 @@ class Solution():
         return matrix
 
 s1 = Solution()
-print(s1.setMatrixZeroes([[1,1,1],[1,0,1],[1,1,1]]
+print(s1.setMatrixZeroes([[1,1,1],[1,0,1],[1,1,1]]))
 
-))
+

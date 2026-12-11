@@ -17,6 +17,8 @@ class Solution():
             else:
                 right -=1
 
+                
+
         return "No"
 
 s1 = Solution()
