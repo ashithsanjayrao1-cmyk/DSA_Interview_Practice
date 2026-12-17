@@ -11,6 +11,9 @@ class SOlution():
 
 
             for j in range(i,n):
+
+
+                
                 if hash_arr[ord(s[j])] == 1:
                     break
                 length = (j-i+1)

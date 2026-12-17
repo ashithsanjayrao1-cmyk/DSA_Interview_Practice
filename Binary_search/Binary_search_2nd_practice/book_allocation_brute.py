@@ -19,6 +19,8 @@ class Solution():
             return -1
 
 
+
+
         low = max(arr)
         high = sum(arr)
 

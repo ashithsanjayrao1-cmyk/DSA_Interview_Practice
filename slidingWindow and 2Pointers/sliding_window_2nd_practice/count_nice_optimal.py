@@ -28,6 +28,11 @@ class Solution():
 
         return count
 
+
+
+
+    
+
     def nice(self,arr,k):
 
         return self.niceSubarrays(arr,k) - self.niceSubarrays(arr,k-1)
